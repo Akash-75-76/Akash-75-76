@@ -78,6 +78,13 @@ I'm a final-year IT student in Pune and a **DevOps Engineer Intern at PropMv**. 
 
 **A few more:** [RepCoach](https://repcoach-rho.vercel.app) counts your gym reps with the camera and tells you what to fix. [ResumeMark](https://resumemark.vercel.app) checks a job post line by line against your resume. [GuruGrid](https://guru-grid.vercel.app) is my final-year team project, which builds a college timetable without clashes.
 
+## My GitHub contributions
+
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Akash-75-76/Akash-75-76/stats/stats-phone.svg">
+  <img src="https://raw.githubusercontent.com/Akash-75-76/Akash-75-76/stats/stats.svg" width="100%" alt="GitHub contributions: weekly activity over the last 12 months, longest streak and most used languages">
+</picture>
+
 ## What I work with
 
 | | |
