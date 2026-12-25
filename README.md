@@ -5,7 +5,7 @@
 
 I'm a final-year IT student in Pune and a **DevOps Engineer Intern at PropMv**. Before this I spent a year as a software developer intern at The Frick, building SaaS features and APIs. I like doing both halves of the job: writing the code, and making sure it reaches people without breaking.
 
-**[Portfolio](https://akash-deshmukh.vercel.app)** &nbsp;|&nbsp; **[Resume](https://akash-deshmukh.vercel.app/files/resume.pdf)** &nbsp;|&nbsp; **[LinkedIn](https://www.linkedin.com/in/akash-deshmukh410/)** &nbsp;|&nbsp; **[Email](mailto:deshmukhaakash752005@gmail.com)**
+ **[LinkedIn](https://www.linkedin.com/in/akash-deshmukh410/)** &nbsp;|&nbsp; **[Email](mailto:deshmukhaakash752005@gmail.com)**
 
 > Open to full-time internships now, and full-time software developer roles from June 2027.
 
