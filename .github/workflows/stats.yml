@@ -1,0 +1,30 @@
+name: Update stats card
+
+on:
+  schedule:
+    - cron: "23 19 * * *" # 00:53 in India
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["stats/**", ".github/workflows/stats.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 stats/card.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      # The pictures live on their own branch with one commit, so main stays clean.
+      - run: |
+          cd out
+          git init -q -b stats
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "Update stats card"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" stats
